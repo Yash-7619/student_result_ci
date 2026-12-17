@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: https://github.com/Yash-7619/student_result_ci.git
+                    url: 'https://github.com/Yash-7619/student_result_ci.git'
             }
         }
 

@@ -26,3 +26,4 @@ marks = [80, 75, 90]
 result = calculate_result(marks)
 
 print(result)
+# Updated application code
